@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo Profissional - Guilherme Ferreira</title>
+  <style>
+    :root {
+      --cor-principal: #0056b3;
+      --cor-secundaria: #f5f5f5;
+      --texto: #333;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--cor-secundaria);
+      color: var(--texto);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--cor-principal);
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: var(--cor-principal);
+    }
+
+    header p {
+      margin: 5px 0;
+    }
+
+    .foto-perfil {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--cor-principal);
+      margin-bottom: 10px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: var(--cor-principal);
+      border-left: 4px solid var(--cor-principal);
+      padding-left: 10px;
+      margin-bottom: 15px;
+    }
+
+    .item {
+      margin-bottom: 20px;
+    }
+
+    .item h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .item p {
+      margin: 5px 0;
+    }
+
+    .periodo {
+      font-style: italic;
+      color: #666;
+    }
+
+    ul {
+      margin: 8px 0 0 20px;
+    }
+
+    .servicos, .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: var(--cor-principal);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .btn-download {
+      display: inline-block;
+      background: var(--cor-principal);
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn-download:hover {
+      background: #003d82;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+
+    @media print {
+      .btn-download {
+        display: none;
+      }
+      body {
+        background: #fff;
+      }
+      .container {
+        box-shadow: none;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://i.im.ge/2025/10/15/ng6ko4.SaveClip-App-306286458-1554822191603785-1497837730325531743-n.jpeg" alt="Foto de Perfil" class="foto-perfil">
+      <h1>Guilherme Ferreira da silva</h1>
+      <p>📍 São Paulo - SP | 📞 (11) 94936-3465 | ✉️ guiihdokit@gmail.com</p>
+      <p>💼 Profissional dedicado, com experiência em atendimento, eventos e suporte administrativo, buscando novos desafios e oportunidades de crescimento.</p>
+      <a href="#" class="btn-download" onclick="window.print()">📄 Baixar Currículo em PDF</a>
+    </header>
+
+    <section>
+      <h2>Formação Acadêmica</h2>
+      <div class="item">
+        <h3>: universidade FMU FIAM FAAM  – Bacharelado Tecnologia em marketing digital</h3>
+        <p class="periodo">2022 – 2024</p>
+        <p>Curso voltado para formação profissional completa, com ênfase em competências técnicas, comunicação, gestão de projetos e trabalho em equipe.</p>
+        <ul>
+          <li>Participação em projetos acadêmicos de inovação e eventos internos.</li>
+          <li>Experiência em atividades extracurriculares e organização de trabalhos em grupo.</li>
+          <li>Desenvolvimento de visão analítica e prática do mercado de trabalho.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experiência Profissional</h2>
+
+      <div class="item">
+        <h3>Estagiário – : comap </h3>
+        <p class="periodo">Março de 2023 – Dezembro de 2023 | São Paulo - SP</p>
+        <p>Estágio no setor administrativo, com foco em suporte operacional, organização de processos e atendimento.</p>
+        <ul>
+          <li>Organização de documentos internos e controle de planilhas de acompanhamento.</li>
+          <li>Suporte à equipe de gestão e atendimento direto ao público interno e externo.</li>
+          <li>Participação no controle de processos administrativos e metas da equipe.</li>
+          <li>Desenvolvimento de habilidades em comunicação e responsabilidade profissional.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>Atendimento e Eventos – Showbar</h3>
+        <p class="periodo">Janeiro de 2021 – Julho de 2024 | São Paulo - SP</p>
+        <p>Atuação direta em eventos e atendimento ao público, com foco em hospitalidade e organização de experiências ao vivo.</p>
+        <ul>
+          <li>Recepção de clientes, organização de filas e controle de entradas.</li>
+          <li>Atendimento ágil e eficiente em ambientes com grande fluxo de pessoas.</li>
+          <li>Suporte em caixa, mesas e logística dos eventos.</li>
+          <li>Fortalecimento de habilidades de comunicação, trabalho em equipe e agilidade operacional.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Serviços e Habilidades</h2>
+      <div class="servicos">
+        <div class="tag">Atendimento ao Cliente</div>
+        <div class="tag">Organização de Eventos</div>
+        <div class="tag">Suporte Administrativo</div>
+        <div class="tag">Comunicação Interpessoal</div>
+        <div class="tag">Planejamento Operacional</div>
+        <div class="tag">Trabalho em Equipe</div>
+        <div class="tag">Flexibilidade e Proatividade</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Informações Adicionais</h2>
+      <p>✔ Disponibilidade para início imediato<br>
+         ✔ Interesse em oportunidades nas áreas de atendimento, administração e eventos<br>
+         ✔ Facilidade para trabalhar em equipe e em ambientes dinâmicos<br>
+         ✔ Pontualidade, responsabilidade e foco em resultados</p>
+    </section>
+  </div>
+</body>
+</html>
